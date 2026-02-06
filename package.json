@@ -1,0 +1,35 @@
+{
+  "name": "mcpops",
+  "version": "0.1.0",
+  "description": "Universal MCP operations CLI — manage any MCP gateway from one control plane",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "mcpops": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "commander": "^12.0.0",
+    "yaml": "^2.4.0",
+    "chalk": "^5.3.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^2.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": ["mcp", "operations", "cli", "gateway", "federation", "iot", "metamcp"],
+  "author": "Symbia Labs",
+  "license": "MIT"
+}
